@@ -1,6 +1,6 @@
 # Digest is the multi-arch index for library/python:3.12-slim, taken from
 # registry-1.docker.io Docker-Content-Digest (verified 2026-10-28).
-FROM python:3.12-slim@sha256:aa943ce411423c7582288f18707ff66eddcbaeb510502d747a72aeb34f30d159
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
 
 # The dashboard listens on loopback. CMD below passes --host 127.0.0.1.
 # Strict auth is the default, so this image needs a token even on loopback,
